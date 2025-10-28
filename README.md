@@ -66,8 +66,9 @@ Installation
 
 Clone the repository:
 
-git clone https://github.com/Harshitsankhwar/EDA-and-Dashboard-project.git
-cd EDA-and-Dashboard-project
+git clone[https://github.com/tanvisandbhor/Ecommerce-sales-Analysis.git](https://github.com/tanvisandbhor/Ecommerce-sales-Analysis)
+cd Ecommerce-sales-Analysis
+
 
 
 Create and activate a virtual environment:
